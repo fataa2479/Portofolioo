@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi</title>
+
+    <!-- 1. Google Fonts (Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- 5. Efek Hover & Transisi -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hover-card,
+        .hover-btn,
+        .hover-contact {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+        }
+
+        .hover-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1);
+        }
+
+        .hover-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.08);
+            box-shadow: 0 6px 14px rgba(15, 23, 42, 0.15);
+        }
+
+        .hover-contact:hover {
+            transform: translateY(-3px) scale(1.01);
+            filter: brightness(1.07);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.28);
+        }
+    </style>
+</head>
+
+
+<body style="
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    box-sizing: border-box;
+">
+
+
+    <!-- Bagian Header dengan Video -->
+    <header style="
+        position: relative;
+        overflow: hidden;
+        color: white;
+        text-align: center;
+        padding: 56px 20px 82px 20px;
+        box-sizing: border-box;
+    ">
+        <video
+            autoplay
+            loop
+            muted
+            playsinline
+            style="
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                z-index: 0;
+            "
+        >
+            <source src="Images_KKA/banner.mp4" type="video/mp4">
+        </video>
+
+        <!-- Lapisan gelap tipis supaya tulisan tetap jelas -->
+        <div style="
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.42);
+            z-index: 1;
+        "></div>
+
+        <div style="
+            position: relative;
+            z-index: 2;
+        ">
+            <h1 style="margin: 0; font-size: 32px; letter-spacing: 1px; text-shadow: 0 2px 8px rgba(0,0,0,0.45);">PORTOFOLIO</h1>
+            <p style="margin-bottom: 0; margin-top: 6px; font-size: 15px; text-shadow: 0 2px 6px rgba(0,0,0,0.45);">
+                Pelajar | Calon Web Developer
+            </p>
+        </div>
+    </header>
+
+
+    <!-- 2. Bagian Profil (Efek Overlap ke Header) -->
+    <section class="hover-card" style="
+        position: relative;
+        z-index: 3;
+        text-align: center;
+        padding: 30px 20px;
+        background-color: white;
+        margin: -48px auto 20px auto;
+        width: calc(100% - 32px);
+        max-width: 700px;
+        box-sizing: border-box;
+        border-radius: 14px;
+        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+    ">
+        <img
+            src="Images_KKA/alfata1.jpg"
+            alt="Foto profil"
+            style="
+                width: 150px;
+                height: 150px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 4px solid #2e5a34;
+                box-shadow: 0 6px 16px rgba(46, 90, 52, 0.25);
+            "
+        >
+
+
+        <h2 style="color: #406e49; margin-top: 16px; margin-bottom: 10px;">
+            ALFATA DWIPA DEWSON
+        </h2>
+
+
+        <p style="line-height: 1.8; max-width: 540px; margin: 0 auto; color: #334155;">
+            Halo! Saya Alfata Dwipa Dewson, seorang pelajar yang tertarik dengan dunia web development. Saya sedang belajar HTML dan CSS untuk membangun website yang menarik dan fungsional.
+        </p>
+    </section>
+
+
+    <!-- Bagian Kemampuan Akademik -->
+    <section style="
+        background-color: white;
+        padding: 25px 20px;
+        margin: 20px auto;
+        width: calc(100% - 32px);
+        max-width: 700px;
+        box-sizing: border-box;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    ">
+
+        <h2 style="
+            color: #406e49;
+            text-align: center;
+            margin-top: 0;
+        ">
+            Kemampuan Akademik
+        </h2>
+
+        <p style="
+            text-align: center;
+            color: #64748b;
+            line-height: 1.6;
+            max-width: 540px;
+            margin: 0 auto 20px auto;
+        ">
+            Mata pelajaran yang saya pelajari dan
+            kembangkan selama menempuh pendidikan di SMA.
+        </p>
+
+        <!-- Matematika -->
+        <div class="hover-card" style="
+            background-color: #eff6ff;
+            padding: 18px 20px;
+            margin: 16px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #2563eb;
+        ">
+            <h3 style="margin-top: 0; color: #1d4ed8;">
+                📐 Matematika
+            </h3>
+            <p style="line-height: 1.5; margin-bottom: 14px;">
+                Mampu memahami konsep matematika,
+                melakukan perhitungan, dan menyelesaikan soal.
+            </p>
+            <div style="
+                background-color: #dbeafe;
+                height: 10px;
+                border-radius: 10px;
+                overflow: hidden;
+            ">
+                <div style="
+                    background-color: #2563eb;
+                    width: 80%;
+                    height: 10px;
+                    border-radius: 10px;
+                "></div>
+            </div>
+            <p style="font-size: 13px; color: #475569; margin-top: 8px; margin-bottom: 0;">
+                Penguasaan: 80%
+            </p>
+        </div>
+
+        <!-- Bahasa Indonesia -->
+        <div class="hover-card" style="
+            background-color: #f0fdfa;
+            padding: 18px 20px;
+            margin: 16px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #0d9488;
+        ">
+            <h3 style="margin-top: 0; color: #0f766e;">
+                📚 Bahasa Indonesia
+            </h3>
+            <p style="line-height: 1.5; margin-bottom: 14px;">
+                Mampu memahami bacaan, menulis teks,
+                dan menyampaikan pendapat dengan baik.
+            </p>
+            <div style="
+                background-color: #ccfbf1;
+                height: 10px;
+                border-radius: 10px;
+                overflow: hidden;
+            ">
+                <div style="
+                    background-color: #0d9488;
+                    width: 85%;
+                    height: 10px;
+                    border-radius: 10px;
+                "></div>
+            </div>
+            <p style="font-size: 13px; color: #475569; margin-top: 8px; margin-bottom: 0;">
+                Penguasaan: 85%
+            </p>
+        </div>
+
+        <!-- Bahasa Inggris -->
+        <div class="hover-card" style="
+            background-color: #f5f3ff;
+            padding: 18px 20px;
+            margin: 16px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #7c3aed;
+        ">
+            <h3 style="margin-top: 0; color: #6d28d9;">
+                🌎 Bahasa Inggris
+            </h3>
+            <p style="line-height: 1.5; margin-bottom: 14px;">
+                Mampu memahami kosakata, membaca teks,
+                dan melakukan percakapan sederhana.
+            </p>
+            <div style="
+                background-color: #ede9fe;
+                height: 10px;
+                border-radius: 10px;
+                overflow: hidden;
+            ">
+                <div style="
+                    background-color: #7c3aed;
+                    width: 90%;
+                    height: 10px;
+                    border-radius: 10px;
+                "></div>
+            </div>
+            <p style="font-size: 13px; color: #475569; margin-top: 8px; margin-bottom: 0;">
+                Penguasaan: 90%
+            </p>
+        </div>
+
+        <!-- Informatika -->
+        <div class="hover-card" style="
+            background-color: #fff7ed;
+            padding: 18px 20px;
+            margin: 16px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #ea580c;
+        ">
+            <h3 style="margin-top: 0; color: #c2410c;">
+                💻 Informatika
+            </h3>
+            <p style="line-height: 1.5; margin-bottom: 14px;">
+                Memahami dasar komputer, algoritma,
+                serta membuat halaman web dengan HTML dan CSS.
+            </p>
+            <div style="
+                background-color: #ffedd5;
+                height: 10px;
+                border-radius: 10px;
+                overflow: hidden;
+            ">
+                <div style="
+                    background-color: #ea580c;
+                    width: 90%;
+                    height: 10px;
+                    border-radius: 10px;
+                "></div>
+            </div>
+            <p style="font-size: 13px; color: #475569; margin-top: 8px; margin-bottom: 0;">
+                Penguasaan: 90%
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Bagian Proyek dan Karya Saya -->
+    <section style="
+        background-color: white;
+        padding: 25px 20px;
+        margin: 20px auto;
+        width: calc(100% - 32px);
+        max-width: 700px;
+        box-sizing: border-box;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    ">
+
+
+        <h2 style="
+            color: #406e49;
+            text-align: center;
+            margin-top: 0;
+        ">
+            Proyek dan Karya Saya
+        </h2>
+
+
+        <p style="
+            color: #64748b;
+            text-align: center;
+            line-height: 1.6;
+            max-width: 540px;
+            margin: 0 auto 20px auto;
+        ">
+            Berikut beberapa proyek dan karya yang saya
+            kerjakan selama belajar di SMA.
+        </p>
+
+
+        <!-- Proyek 1 -->
+        <div class="hover-card" style="
+            background-color: #eff6ff;
+            padding: 18px 20px;
+            margin: 18px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #2563eb;
+        ">
+            <p style="
+                color: #2563eb;
+                font-size: 13px;
+                font-weight: 700;
+                margin-top: 0;
+            ">
+                INFORMATIKA
+            </p>
+
+
+            <h3 style="margin-top: 0;">Website Portofolio Pribadi</h3>
+
+
+            <p style="line-height: 1.7;">
+                Membuat website yang menampilkan profil,
+                kemampuan akademik, dan karya pribadi
+                menggunakan HTML dan CSS Inline.
+            </p>
+
+
+            <p style="font-size: 13px; color: #475569;">
+                Kemampuan: HTML, CSS, desain web.
+            </p>
+
+
+            <a href="proyek1.html"
+               class="hover-btn"
+               style="
+                   display: inline-block;
+                   background-color: #2563eb;
+                   color: white;
+                   padding: 10px 16px;
+                   border-radius: 6px;
+                   text-decoration: none;
+                   font-weight: 600;
+               ">
+                Lihat Proyek
+            </a>
+        </div>
+
+
+        <!-- Proyek 2 -->
+        <div class="hover-card" style="
+            background-color: #f0fdfa;
+            padding: 18px 20px;
+            margin: 18px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #0d9488;
+        ">
+            <p style="
+                color: #0d9488;
+                font-size: 13px;
+                font-weight: 700;
+                margin-top: 0;
+            ">
+                BIOLOGI
+            </p>
+
+
+            <h3 style="margin-top: 0;">Poster Peduli Lingkungan</h3>
+
+
+            <p style="line-height: 1.7;">
+                Membuat poster edukasi tentang pentingnya
+                menjaga kebersihan dan mengurangi sampah
+                plastik di lingkungan sekolah.
+            </p>
+
+
+            <p style="font-size: 13px; color: #475569;">
+                Kemampuan: riset, desain, komunikasi.
+            </p>
+
+
+            <a href="poster (1).html"
+               class="hover-btn"
+               style="
+                   display: inline-block;
+                   background-color: #0d9488;
+                   color: white;
+                   padding: 10px 16px;
+                   border-radius: 6px;
+                   text-decoration: none;
+                   font-weight: 600;
+               ">
+                Lihat Karya
+            </a>
+        </div>
+
+
+        <!-- Proyek 3 -->
+        <div class="hover-card" style="
+            background-color: #fff7ed;
+            padding: 18px 20px;
+            margin: 18px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #ea580c;
+        ">
+            <p style="
+                color: #c2410c;
+                font-size: 13px;
+                font-weight: 700;
+                margin-top: 0;
+            ">
+                MATEMATIKA
+            </p>
+
+
+            <h3 style="margin-top: 0;">Survei Data</h3>
+
+
+            <p style="line-height: 1.7;">
+                Mengumpulkan data frekuensi olahraga dan heartrate teman
+                sekelas, menyajikannya dalam grafik, dan
+                membuat kesimpulan sederhana.
+            </p>
+
+
+            <p style="font-size: 13px; color: #475569;">
+                Kemampuan: pengolahan data, grafik, analisis.
+            </p>
+
+
+            <a href="proyek3.html"
+               class="hover-btn"
+               style="
+                   display: inline-block;
+                   background-color: #ea580c;
+                   color: white;
+                   padding: 10px 16px;
+                   border-radius: 6px;
+                   text-decoration: none;
+                   font-weight: 600;
+               ">
+                Lihat Proyek
+            </a>
+        </div>
+
+
+    </section>
+
+
+    <!-- Bagian Hubungi Saya -->
+    <section style="
+        background-color: #0f172a;
+        color: white;
+        padding: 35px 22px;
+        margin: 20px auto;
+        width: calc(100% - 32px);
+        max-width: 660px;
+        box-sizing: border-box;
+        border-radius: 18px;
+        text-align: center;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    ">
+
+
+        <h2 style="
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 10px;
+        ">
+            Hubungi Saya
+        </h2>
+
+
+        <p style="
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        ">
+            Terima kasih sudah mengunjungi portofolio saya.
+            Mari terhubung dan berbagi ide bersama!
+        </p>
+
+
+        <!-- Tombol WhatsApp -->
+        <a
+            href="https://wa.me/6281295096449"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover-contact"
+            style="
+                display: block;
+                background-color: #16a34a;
+                color: white;
+                padding: 16px;
+                margin: 12px 0;
+                box-sizing: border-box;
+                border-radius: 12px;
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: 700;
+            "
+        >
+            💬 WhatsApp
+            <span style="
+                display: block;
+                font-size: 12px;
+                font-weight: 400;
+                margin-top: 5px;
+            ">
+                Chat langsung dengan saya
+            </span>
+        </a>
+
+
+        <!-- Tombol Instagram -->
+        <a
+            href="https://www.instagram.com/alfataadn/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover-contact"
+            style="
+                display: block;
+                background-color: #c026d3;
+                color: white;
+                padding: 16px;
+                margin: 12px 0;
+                box-sizing: border-box;
+                border-radius: 12px;
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: 700;
+            "
+        >
+            📸 Instagram
+            <span style="
+                display: block;
+                font-size: 12px;
+                font-weight: 400;
+                margin-top: 5px;
+            ">
+                Lihat aktivitas dan karya saya
+            </span>
+        </a>
+
+
+        <!-- Tombol Email -->
+        <a
+            href="mailto:fataa2479@gmail.com"
+            class="hover-contact"
+            style="
+                display: block;
+                background-color: #2563eb;
+                color: white;
+                padding: 16px;
+                margin: 12px 0;
+                box-sizing: border-box;
+                border-radius: 12px;
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: 700;
+            "
+        >
+            ✉️ Email
+            <span style="
+                display: block;
+                font-size: 12px;
+                font-weight: 400;
+                margin-top: 5px;
+            ">
+                Kirim pesan melalui email
+            </span>
+        </a>
+
+
+        <p style="
+            color: #94a3b8;
+            font-size: 12px;
+            margin-top: 25px;
+            margin-bottom: 0;
+        ">
+            © 2026 Alfata Dwipa Dewson | Portofolio Pribadi
+        </p>
+
+
+    </section>
+
+
+    <!-- Bagian Footer -->
+    <footer style="
+        background-color: #1e293b;
+        color: white;
+        text-align: center;
+        padding: 18px 16px;
+        margin-top: 30px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0;">
+            &copy; 2026 Alfata Dwipa Dewson. Dibuat dengan HTML dan CSS Inline.
+        </p>
+    </footer>
+
+
+</body>
+</html>

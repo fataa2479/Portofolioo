@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Proyek - Website Portofolio Pribadi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hover-card,
+        .hover-back {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, color 0.2s ease;
+        }
+
+        .hover-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+        }
+
+        .hover-back:hover {
+            transform: translateX(-3px);
+            color: #1d4ed8;
+        }
+    </style>
+</head>
+<body style="
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    box-sizing: border-box;
+">
+
+    <!-- Header -->
+    <header style="
+        background-color: #2563eb;
+        color: white;
+        text-align: center;
+        padding: 40px 20px 64px 20px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0 0 8px 0; font-size: 13px; letter-spacing: 1px; font-weight: 700;">
+            PROYEK INFORMATIKA
+        </p>
+        <h1 style="margin: 0; font-size: 28px;">Website Portofolio Pribadi</h1>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="hover-card" style="
+        position: relative;
+        z-index: 2;
+        background-color: white;
+        padding: 28px 22px;
+        margin: -36px auto 24px auto;
+        width: calc(100% - 32px);
+        max-width: 700px;
+        box-sizing: border-box;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+    ">
+        <a href="Porto2.html" class="hover-back" style="
+            display: inline-block;
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 20px;
+        ">&larr; Kembali ke Portofolio</a>
+
+        <h2 style="color: #1d4ed8; margin-top: 0;">Tentang Proyek</h2>
+        <p style="line-height: 1.8; color: #334155;">
+            Website ini dibuat sebagai tugas mata pelajaran Informatika untuk melatih struktur dasar HTML5 dan pengaturan tata letak menggunakan CSS Inline. Halaman dirancang agar bersih, responsif di layar HP maupun laptop, serta mudah dibaca.
+        </p>
+
+        <!-- Highlight Fitur -->
+        <div class="hover-card" style="
+            background-color: #eff6ff;
+            padding: 18px 20px;
+            margin: 20px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #2563eb;
+        ">
+            <h3 style="margin-top: 0; color: #1d4ed8;">Fitur & Struktur Halaman</h3>
+            <ul style="line-height: 1.8; margin-bottom: 0; padding-left: 20px; color: #334155;">
+                <li><strong>Header & Profil:</strong> Identitas diri, foto profil melingkar, dan deskripsi singkat.</li>
+                <li><strong>Kemampuan Akademik:</strong> Visualisasi tingkat penguasaan mata pelajaran menggunakan <em>progress bar</em>.</li>
+                <li><strong>Galeri Proyek:</strong> Kartu proyek lintas mata pelajaran dengan tautan halaman detail.</li>
+                <li><strong>Kontak Langsung:</strong> Tautan cepat menuju WhatsApp, Instagram, dan Email.</li>
+            </ul>
+        </div>
+
+        <h3 style="color: #1e293b;">Teknologi yang Digunakan</h3>
+        <p style="line-height: 1.7; color: #334155; margin-bottom: 0;">
+            HTML5 Semantik, CSS Inline (Box Model, Border Radius, Box Shadow), dan desain responsif untuk berbagai ukuran layar.
+        </p>
+    </main>
+
+    <!-- Footer -->
+    <footer style="
+        background-color: #1e293b;
+        color: white;
+        text-align: center;
+        padding: 18px 16px;
+        margin-top: 30px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0; font-size: 14px;">
+            &copy; 2026 Alfata Dwipa Dewson | Kelas XII ICC 02
+        </p>
+    </footer>
+
+</body>
+</html>

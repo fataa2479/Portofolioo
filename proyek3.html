@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Proyek - Survei Data Olahraga &amp; Heartrate</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hover-card,
+        .hover-back {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, color 0.2s ease;
+        }
+
+        .hover-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+        }
+
+        .hover-back:hover {
+            transform: translateX(-3px);
+            color: #c2410c;
+        }
+    </style>
+</head>
+<body style="
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    box-sizing: border-box;
+">
+
+    <!-- Header -->
+    <header style="
+        background-color: #ea580c;
+        color: white;
+        text-align: center;
+        padding: 40px 20px 64px 20px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0 0 8px 0; font-size: 13px; letter-spacing: 1px; font-weight: 700;">
+            PROYEK MATEMATIKA &bull; STATISTIKA
+        </p>
+        <h1 style="margin: 0; font-size: 28px;">Survei Frekuensi Olahraga &amp; Heartrate</h1>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="hover-card" style="
+        position: relative;
+        z-index: 2;
+        background-color: white;
+        padding: 28px 22px;
+        margin: -36px auto 24px auto;
+        width: calc(100% - 32px);
+        max-width: 700px;
+        box-sizing: border-box;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+    ">
+        <a href="Porto2.html" class="hover-back" style="
+            display: inline-block;
+            color: #ea580c;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 20px;
+        ">&larr; Kembali ke Portofolio</a>
+
+        <h2 style="color: #c2410c; margin-top: 0;">Deskripsi Penelitian</h2>
+        <p style="line-height: 1.8; color: #334155;">
+            Proyek statistika ini bertujuan melihat hubungan antara frekuensi olahraga mingguan teman sekelas dengan rata-rata detak jantung istirahat (<em>resting heartrate</em>) dalam satuan BPM (<em>Beats Per Minute</em>).
+        </p>
+
+        <!-- Tabel Ringkasan Data -->
+        <h3 style="color: #1e293b; margin-bottom: 12px;">Ringkasan Data Sampel Kelas</h3>
+        <div style="overflow-x: auto; margin-bottom: 20px; box-sizing: border-box;">
+            <table style="
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 14px;
+            ">
+                <thead>
+                    <tr style="background-color: #ea580c; color: white; text-align: left;">
+                        <th style="padding: 12px; border-radius: 8px 0 0 0;">Kategori Olahraga / Minggu</th>
+                        <th style="padding: 12px;">Jumlah Siswa</th>
+                        <th style="padding: 12px; border-radius: 0 8px 0 0;">Rata-rata Heartrate</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #fff7ed;">
+                        <td style="padding: 12px; border-bottom: 1px solid #fed7aa;">Jarang (0 &ndash; 1 kali)</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #fed7aa;">12 siswa</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #fed7aa;"><strong>82 BPM</strong></td>
+                    </tr>
+                    <tr style="background-color: #ffffff;">
+                        <td style="padding: 12px; border-bottom: 1px solid #fed7aa;">Sedang (2 &ndash; 3 kali)</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #fed7aa;">14 siswa</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #fed7aa;"><strong>74 BPM</strong></td>
+                    </tr>
+                    <tr style="background-color: #fff7ed;">
+                        <td style="padding: 12px;">Rutin (&ge; 4 kali)</td>
+                        <td style="padding: 12px;">6 siswa</td>
+                        <td style="padding: 12px;"><strong>66 BPM</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Visualisasi Bar Sederhana dengan CSS -->
+        <div class="hover-card" style="
+            background-color: #fff7ed;
+            padding: 18px 20px;
+            margin: 20px 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #ea580c;
+        ">
+            <h3 style="margin-top: 0; color: #c2410c;">Perbandingan Rata-rata Heartrate</h3>
+            
+            <p style="margin: 10px 0 6px 0; font-size: 13px;">Jarang Olahraga (82 BPM)</p>
+            <div style="background-color: #ffedd5; height: 12px; border-radius: 8px; overflow: hidden;">
+                <div style="background-color: #ea580c; width: 82%; height: 12px; border-radius: 8px;"></div>
+            </div>
+
+            <p style="margin: 12px 0 6px 0; font-size: 13px;">Olahraga Sedang (74 BPM)</p>
+            <div style="background-color: #ffedd5; height: 12px; border-radius: 8px; overflow: hidden;">
+                <div style="background-color: #f97316; width: 74%; height: 12px; border-radius: 8px;"></div>
+            </div>
+
+            <p style="margin: 12px 0 6px 0; font-size: 13px;">Rutin Olahraga (66 BPM)</p>
+            <div style="background-color: #ffedd5; height: 12px; border-radius: 8px; overflow: hidden;">
+                <div style="background-color: #16a34a; width: 66%; height: 12px; border-radius: 8px;"></div>
+            </div>
+        </div>
+
+        <h3 style="color: #1e293b;">Kesimpulan Analisis</h3>
+        <p style="line-height: 1.8; color: #334155; margin-bottom: 0;">
+            Berdasarkan data di atas, terdapat kecenderungan korelasi negatif antara frekuensi olahraga dan detak jantung istirahat: semakin rutin siswa berolahraga dalam seminggu, semakin rendah dan stabil rata-rata <em>resting heartrate</em>-nya.
+        </p>
+    </main>
+
+    <!-- Footer -->
+    <footer style="
+        background-color: #1e293b;
+        color: white;
+        text-align: center;
+        padding: 18px 16px;
+        margin-top: 30px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0; font-size: 14px;">
+            &copy; 2026 Alfata Dwipa Dewson | Kelas XII ICC 02
+        </p>
+    </footer>
+
+</body>
+</html>

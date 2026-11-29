@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Karya - Poster Peduli Lingkungan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hover-card,
+        .hover-back {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, color 0.2s ease;
+        }
+
+        .hover-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+        }
+
+        .hover-back:hover {
+            transform: translateX(-3px);
+            color: #0f766e;
+        }
+    </style>
+</head>
+<body style="
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    box-sizing: border-box;
+">
+
+    <!-- Header -->
+    <header style="
+        background-color: #0d9488;
+        color: white;
+        text-align: center;
+        padding: 40px 20px 64px 20px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0 0 8px 0; font-size: 13px; letter-spacing: 1px; font-weight: 700;">
+            KARYA BIOLOGI
+        </p>
+        <h1 style="margin: 0; font-size: 28px;">Poster Peduli Lingkungan</h1>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="hover-card" style="
+        position: relative;
+        z-index: 2;
+        background-color: white;
+        padding: 28px 22px;
+        margin: -36px auto 24px auto;
+        width: calc(100% - 32px);
+        max-width: 700px;
+        box-sizing: border-box;
+        border-radius: 14px;
+        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+    ">
+        <a href="Porto2.html" class="hover-back" style="
+            display: inline-block;
+            color: #0d9488;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 20px;
+        ">&larr; Kembali ke Portofolio</a>
+
+        <!-- Pratinjau Poster -->
+        <div style="
+            background-color: #f0fdfa;
+            border: 2px dashed #0d9488;
+            border-radius: 12px;
+            padding: 28px 18px;
+            text-align: center;
+            margin-bottom: 24px;
+            box-sizing: border-box;
+        ">
+            <p style="font-size: 36px; margin: 0 0 8px 0;">🌱♻️</p>
+            <h3 style="color: #0f766e; margin: 0 0 14px 0;">Pratinjau Poster Kampanye</h3>
+            <img
+                src="Images_KKA/poster.jpg"
+                alt="Poster Peduli Lingkungan"
+                style="
+                    display: block;
+                    width: 100%;
+                    max-height: 450px;
+                    object-fit: contain;
+                    margin: 0 auto;
+                    border-radius: 8px;
+                "
+            >
+        </div>
+
+        <h2 style="color: #0f766e; margin-top: 0;">Latar Belakang & Tujuan</h2>
+        <p style="line-height: 1.8; color: #334155;">
+            Karya ini dibuat untuk mengedukasi warga sekolah mengenai dampak penumpukan sampah plastik sekali pakai terhadap ekosistem lokal serta mengajak siswa menerapkan kebiasaan membawa botol minum (<em>tumbler</em>) dan kotak makan sendiri.
+        </p>
+
+        <!-- Poin Utama Poster -->
+        <div class="hover-card" style="
+            background-color: #f0fdfa;
+            padding: 18px 20px;
+            margin: 20px 0 0 0;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border-left: 5px solid #0d9488;
+        ">
+            <h3 style="margin-top: 0; color: #0f766e;">Pesan Utama Kampanye (3R)</h3>
+            <ul style="line-height: 1.8; margin-bottom: 0; padding-left: 20px; color: #334155;">
+                <li><strong>Reduce:</strong> Kurangi penggunaan kantong kresek dan sedotan plastik di kantin sekolah.</li>
+                <li><strong>Reuse:</strong> Gunakan wadah makan dan botol minum yang dapat dipakai berulang kali.</li>
+                <li><strong>Recycle:</strong> Pilah sampah organik dan anorganik sesuai tempat sampah yang tersedia.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="
+        background-color: #1e293b;
+        color: white;
+        text-align: center;
+        padding: 18px 16px;
+        margin-top: 30px;
+        box-sizing: border-box;
+    ">
+        <p style="margin: 0; font-size: 14px;">
+            &copy; 2026 Alfata Dwipa Dewson | Kelas XII ICC 02
+        </p>
+    </footer>
+
+</body>
+</html>
